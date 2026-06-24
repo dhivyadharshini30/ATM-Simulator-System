@@ -29,3 +29,8 @@ Documentation
 
 Project report available in this repository.# ATM-Simulator-System
 A Java Swing based ATM Simulator that replicates core banking operations through secure authentication and file based storage.
+
+## Project Report
+
+The complete project report is available in:
+- ATM-Simulator-Project-Report.pdf
